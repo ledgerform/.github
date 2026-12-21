@@ -11,7 +11,7 @@ event to Xero for review.
 - Every run fails unless its ledger matches on-chain balances.
 - Drafts only. The bookkeeper posts, not the software.
 
-A free beta for a small number of UK practices starts in January 2027:
+A free beta for a small number of UK practices starts in February 2027:
 https://ledgerform.co.uk
 
 Ledgerform is a trading name of JonAdamLabs Ltd, registered in England and
